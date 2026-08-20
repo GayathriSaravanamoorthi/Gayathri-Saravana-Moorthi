@@ -1,7 +1,7 @@
 # Gayathri-Saravana-Moorthi
 Subject Matter Expert | KYC & AML Specialist | Global Banking Compliance(Europe, UK and rest of the world)
 
-Gayathri S – KYC and AML Specialist | Finance Portfoli0 KYC and AML professional with 4+ years of experience in client onboarding, CDD/EDD, sanctions and PEP screening, quality control, AML remediation, and risk assessment for global banking and financial services. Currently pursuing an MSc in International Corporate Finance in France, with a career goal of combining financial compliance, risk management, and corporate finance.
+KYC and AML Specialist | Finance Portfoli0 KYC and AML professional with 4+ years of experience in client onboarding, CDD/EDD, sanctions and PEP screening, quality control, AML remediation, and risk assessment for global banking and financial services. Currently pursuing an MSc in International Corporate Finance in France, with a career goal of combining financial compliance, risk management, and corporate finance.
 
 ## Areas of Expertise
 - KYC & AML Compliance
